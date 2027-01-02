@@ -1,0 +1,21 @@
+{
+  "api_version": 1,
+  "id": "kibo.secret-hunter",
+  "name": "Secret & JWT Leak Hunter",
+  "version": "1.0.0",
+  "description": "Scans HTTP requests and responses (streaming truncated bodies via http_read.get_body_*) and shows redacted matches in a split-pane Kibo tab.",
+  "author": "Kibo SDK Example",
+  "command": "python3",
+  "args": ["-u", "main.py"],
+  "permissions": [
+    "http_read",
+    "ui_tab"
+  ],
+  "subscriptions": {
+    "in_scope_only": false,
+    "methods": [],
+    "mime_types": ["json", "javascript", "html", "text"],
+    "events": ["http_completed"],
+    "max_body_bytes": 524288
+  }
+}

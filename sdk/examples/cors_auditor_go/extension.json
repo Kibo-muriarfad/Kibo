@@ -1,0 +1,21 @@
+{
+  "api_version": 1,
+  "id": "kibo.cors-auditor-go",
+  "name": "CORS & Cookie Auditor (Go)",
+  "version": "1.0.0",
+  "description": "Passively audits HTTP responses for permissive CORS policies and insecure session cookies and renders a live SplitPane inspector tab.",
+  "author": "Kibo SDK Example",
+  "command": "go",
+  "args": ["run", "."],
+  "permissions": [
+    "http_read",
+    "ui_tab"
+  ],
+  "subscriptions": {
+    "in_scope_only": false,
+    "methods": [],
+    "mime_types": ["html", "json", "javascript", "xml", "text"],
+    "events": ["http_completed"],
+    "max_body_bytes": 524288
+  }
+}
